@@ -1,16 +1,17 @@
-## Hi there 👋
+![The Dev Ward: practical labs & sanity checks](assets/dev-ward-github-banner.png)
 
-<!--
-**thedevward/thedevward** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Containers break in ways the docs don't mention. **The Dev Ward** turns those problems into articles and free labs you can run yourself: break it, see why, fix it, and don't go crazy along the way.
 
-Here are some ideas to get you started:
+## Labs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Lab | What you'll do |
+|---|---|
+| [distroless-debugging](https://github.com/thedevward/distroless-debugging) | Debug a container that has no shell, using a temporary sidecar |
+| [trust-dont-guess](https://github.com/thedevward/trust-dont-guess) | Check checksums and Cosign signatures before you run anything |
+| [local-ai-security-tutor](https://github.com/thedevward/local-ai-security-tutor) | Use local AI models to work out which CVEs matter |
+
+## Read the articles
+
+[substack.com/@thedevward](https://substack.com/@thedevward)
+
+Written by [Cristof Ziel](https://www.linkedin.com/in/cziel)
